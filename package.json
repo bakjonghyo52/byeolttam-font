@@ -1,0 +1,31 @@
+{
+  "name": "byeolttam-font",
+  "version": "1.0.0",
+  "description": "Byeolttam Korean display webfont family in four styles",
+  "author": "IntoRest",
+  "license": "MIT",
+  "homepage": "https://intorest.tech/byeolttam.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bakjonghyo52/byeolttam-font.git"
+  },
+  "keywords": [
+    "byeolttam",
+    "font",
+    "korean",
+    "hangul",
+    "woff2",
+    "webfont",
+    "별땀",
+    "한글폰트"
+  ],
+  "files": [
+    "fonts",
+    "byeolttam.css"
+  ],
+  "main": "byeolttam.css",
+  "style": "byeolttam.css",
+  "sideEffects": [
+    "**/*.css"
+  ]
+}
