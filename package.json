@@ -1,8 +1,8 @@
 {
   "name": "byeolttam-font",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "별땀 (Byeolttam) · 게임 타이틀·자수 포스터·공연 영상용 한글 장식 폰트. 픽셀·스티치·별·코드 4종. Decorative Korean fonts for game titles, pixel art, embroidery and music graphics. WOFF2 + CSS · MIT.",
-  "author": "IntoRest",
+  "author": "IntoRest <bak@intorest.tech>",
   "license": "MIT",
   "homepage": "https://intorest.tech/byeolttam.html",
   "repository": {
