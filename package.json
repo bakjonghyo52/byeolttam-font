@@ -1,7 +1,7 @@
 {
   "name": "byeolttam-font",
-  "version": "1.0.0",
-  "description": "Byeolttam Korean display webfont family in four styles",
+  "version": "1.0.1",
+  "description": "별땀 (Byeolttam) · 게임 타이틀·자수 포스터·공연 영상용 한글 장식 폰트. 픽셀·스티치·별·코드 4종. Decorative Korean fonts for game titles, pixel art, embroidery and music graphics. WOFF2 + CSS · MIT.",
   "author": "IntoRest",
   "license": "MIT",
   "homepage": "https://intorest.tech/byeolttam.html",
@@ -17,11 +17,24 @@
     "woff2",
     "webfont",
     "별땀",
-    "한글폰트"
+    "한글폰트",
+    "korean-font",
+    "display-font",
+    "hangul-font",
+    "제목폰트",
+    "상업용무료폰트",
+    "pixel-font",
+    "pixel-art",
+    "embroidery",
+    "game-ui",
+    "픽셀폰트",
+    "자수",
+    "게임폰트"
   ],
   "files": [
     "fonts",
-    "byeolttam.css"
+    "byeolttam.css",
+    "llms.txt"
   ],
   "main": "byeolttam.css",
   "style": "byeolttam.css",
@@ -30,5 +43,8 @@
   ],
   "publishConfig": {
     "access": "public"
+  },
+  "bugs": {
+    "url": "https://github.com/bakjonghyo52/byeolttam-font/issues"
   }
 }

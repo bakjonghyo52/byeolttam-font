@@ -1,0 +1,12 @@
+# 별땀 | Byeolttam
+
+> Decorative Korean fonts for game titles, pixel art, embroidery and music graphics. 게임 타이틀·자수 포스터·공연 영상용 한글 장식 폰트. 픽셀·스티치·별·코드 4종. MIT. 11,172 modern Hangul syllables per WOFF2 file.
+
+- [Usage and CSS family names](https://raw.githubusercontent.com/bakjonghyo52/byeolttam-font/main/README.md)
+- [npm](https://www.npmjs.com/package/byeolttam-font): npm install byeolttam-font
+- [CSS](https://cdn.jsdelivr.net/npm/byeolttam-font@1.0.0/byeolttam.css): import 'byeolttam-font/byeolttam.css' and set font-family: "Byeolttam Gung Pixel", sans-serif; font-weight: 400
+- [Desktop TTF](https://github.com/bakjonghyo52/byeolttam-font/releases/latest/download/Byeolttam-Fonts.zip)
+- [License](https://raw.githubusercontent.com/bakjonghyo52/byeolttam-font/main/LICENSE)
+- [Design kit](https://github.com/bakjonghyo52/byeolttam-design-kit)
+- [Agent skill](https://raw.githubusercontent.com/bakjonghyo52/byeolttam-skill/main/SKILL.md)
+- [Preview](https://intorest.tech/byeolttam.html)
