@@ -11,7 +11,7 @@
 프로젝트 폴더에서 실행하세요.
 
 ```sh
-npm i github:bakjonghyo52/byeolttam-font
+npm i byeolttam-font
 ```
 
 번들러를 쓰면 자바스크립트에서 불러옵니다.
