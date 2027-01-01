@@ -6,6 +6,39 @@
 
 ![별땀 견본](preview.png)
 
+## 컴퓨터에 설치
+
+포토샵, 파워포인트, 피그마처럼 컴퓨터의 글꼴을 쓰는 프로그램용입니다. TTF 4종을 설치합니다. 글꼴 메뉴에는 Byeolttam Gung Pixel, Stitch, Star, Code로 나옵니다.
+
+**AI 에이전트에게 맡기기.** Codex나 Claude Code에 붙여 넣으세요.
+
+```text
+https://github.com/bakjonghyo52/byeolttam-font 저장소의 TTF를 받아 별땀 폰트를 이 컴퓨터에 설치해 줘.
+```
+
+**직접 설치하기.** 쓰는 컴퓨터에 맞는 명령을 실행하고 프로그램을 다시 여세요.
+
+macOS
+
+```sh
+t=$(mktemp -d)
+curl -fL -o "$t/fonts.zip" https://github.com/bakjonghyo52/byeolttam-font/releases/latest/download/Byeolttam-Fonts.zip
+unzip -q "$t/fonts.zip" -d "$t"
+mkdir -p ~/Library/Fonts
+cp "$t"/Byeolttam-Fonts/TTF/*.ttf ~/Library/Fonts/
+```
+
+Windows PowerShell
+
+```powershell
+$t = Join-Path $env:TEMP "byeolttam-font"
+New-Item -ItemType Directory -Force $t | Out-Null
+Invoke-WebRequest https://github.com/bakjonghyo52/byeolttam-font/releases/latest/download/Byeolttam-Fonts.zip -OutFile "$t\fonts.zip"
+Expand-Archive "$t\fonts.zip" $t -Force
+$fonts = (New-Object -ComObject Shell.Application).Namespace(0x14)
+Get-ChildItem "$t\Byeolttam-Fonts" -Recurse -Filter *.ttf | ForEach-Object { $fonts.CopyHere($_.FullName) }
+```
+
 ## 웹폰트 설치
 
 프로젝트 폴더에서 실행하세요.
